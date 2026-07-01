@@ -1,0 +1,6 @@
+{
+  "name": "FighterGripX",
+  "description": "Premium 100% Pure Magnesium Carbonate Grip Powder for serious lifters, weightlifters, powerlifters, and athletes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
